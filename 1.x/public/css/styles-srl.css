@@ -564,7 +564,7 @@ input:not([disabled]):focus,
 select:not([disabled]):focus,
 textarea:not([disabled]):focus,
 button:not([disabled]):focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -572,12 +572,12 @@ iframe:focus,
 [href]:focus,
 [tabindex]:focus,
 [contentEditable="true"]:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
 .usa-focus, .jcc-feedback .jcc-feedback__dialog-body .webform-submission-form fieldset .js-webform-webform-buttons .ui-visual-focus, .jcc-drawer__inner .jcc-chat .jcc-feedback__dialog-body .webform-submission-form fieldset .js-webform-webform-buttons .ui-visual-focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -796,7 +796,7 @@ body {
 }
 
 .usa-button--outline.usa-button--inverse.usa-button--unstyled:focus, .jcc-feedback .jcc-feedback__dialog-body .webform-submission-form fieldset .usa-button--inverse.usa-button--unstyled.jcc-feedback__action-button--webform:focus, .jcc-drawer__inner .jcc-chat .jcc-feedback__dialog-body .webform-submission-form fieldset .usa-button--inverse.usa-button--unstyled.jcc-feedback__action-button--webform:focus, .jcc-feedback .jcc-feedback__dialog-body .webform-submission-form fieldset .js-webform-webform-buttons .usa-button--inverse.usa-button--unstyled.ui-button:focus, .jcc-drawer__inner .jcc-chat .jcc-feedback__dialog-body .webform-submission-form fieldset .js-webform-webform-buttons .usa-button--inverse.usa-button--unstyled.ui-button:focus, .jcc-feedback .jcc-feedback__dialog-body .webform-submission-form fieldset .usa-button--inverse.usa-button--unstyled.button:focus, .jcc-drawer__inner .jcc-chat .jcc-feedback__dialog-body .webform-submission-form fieldset .usa-button--inverse.usa-button--unstyled.button:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -1042,7 +1042,7 @@ body {
 }
 
 .usa-button--unstyled:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -1272,7 +1272,7 @@ img {
 }
 
 .usa-radio__input:focus + .usa-radio__label::before {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0.25rem;
 }
 
@@ -1283,7 +1283,7 @@ img {
 }
 
 .usa-checkbox__input:focus + .usa-checkbox__label::before {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -1418,7 +1418,7 @@ img {
 }
 
 .usa-file-input__choose:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -1614,18 +1614,18 @@ img {
 
 .usa-range:focus::-webkit-slider-thumb {
   background-color: white;
-  -webkit-box-shadow: 0 0 0 2px #face00;
-          box-shadow: 0 0 0 2px #face00;
+  -webkit-box-shadow: 0 0 0 2px #2c608a;
+          box-shadow: 0 0 0 2px #2c608a;
 }
 
 .usa-range:focus::-moz-range-thumb {
   background-color: white;
-  box-shadow: 0 0 0 2px #face00;
+  box-shadow: 0 0 0 2px #2c608a;
 }
 
 .usa-range:focus::-ms-thumb {
   background-color: white;
-  box-shadow: 0 0 0 2px #face00;
+  box-shadow: 0 0 0 2px #2c608a;
 }
 
 .usa-range::-webkit-slider-runnable-track {
@@ -2910,7 +2910,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-link:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -2998,7 +2998,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-prose > a:focus, .jcc-callout > a:focus, .jcc-card__excerpt > a:focus, .jcc-step__excerpt > a:focus, .jcc-timeline-item__excerpt > a:focus, .jcc-read-more__content > a:focus, .jcc-header-group__lead > a:focus, .jcc-header-group__body > a:focus, .jcc-cards-with-button__container > ul > li > .jcc-cards-with-button__read_more > a:focus, .jcc-cards-with-list__container > ul > li > .jcc-cards-with-list__read_more > a:focus, .jcc-modal .jcc-modal__dialog .jcc-modal__content > a:focus, .jcc-text-section-aside .jcc-text-section-aside__content .jcc-card__excerpt > a:focus, .jcc-text-section-location__content > a:focus, .jcc-text-section-location__column-left > a:focus, .jcc-text-section-location__column-right > a:focus, .jcc-text-section__column-left > a:focus, .jcc-text-section__column-right > a:focus, .jcc-wayfinder-section__content > a:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -3197,7 +3197,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-accordion__button:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -3303,7 +3303,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-alert__text a:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -3613,7 +3613,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-banner__button:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -3981,7 +3981,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-footer__return-to-top a:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -4077,7 +4077,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-footer__secondary-link a:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -4352,7 +4352,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-form a:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -4478,7 +4478,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-menu-btn:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -4691,7 +4691,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-nav__primary button:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -4819,7 +4819,7 @@ button.usa-combo-box__clear-input:focus {
 }
 
 .usa-nav__close:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -5076,7 +5076,7 @@ input[type="search"] {
 }
 
 .usa-skipnav:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -17732,7 +17732,7 @@ html[dir="rtl"] .jcc-steps-section .jcc-postcard--has-background-color--dark--se
 }
 
 .jcc-read-more__trigger:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
@@ -19456,6 +19456,13 @@ nav.jcc-primary-nav {
 .jcc-header--inverted .usa-nav input:focus,
 .jcc-header--inverted .usa-navbar a:focus,
 .jcc-header--inverted .usa-navbar button:focus,
+.usa-button.usa-button--inverse:focus,
+.jcc-feedback .jcc-feedback__dialog-body .webform-submission-form fieldset .usa-button--inverse.jcc-feedback__action-button--webform:focus,
+.jcc-drawer__inner .jcc-chat .jcc-feedback__dialog-body .webform-submission-form fieldset .usa-button--inverse.jcc-feedback__action-button--webform:focus,
+.jcc-feedback .jcc-feedback__dialog-body .webform-submission-form fieldset .js-webform-webform-buttons .usa-button--inverse.ui-button:focus,
+.jcc-drawer__inner .jcc-chat .jcc-feedback__dialog-body .webform-submission-form fieldset .js-webform-webform-buttons .usa-button--inverse.ui-button:focus,
+.jcc-feedback .jcc-feedback__dialog-body .webform-submission-form fieldset .usa-button--inverse.button:focus,
+.jcc-drawer__inner .jcc-chat .jcc-feedback__dialog-body .webform-submission-form fieldset .usa-button--inverse.button:focus,
 .jcc-switchboard--has-background-color--dark .jcc-switchboard__footer .usa-button:focus,
 .jcc-switchboard--has-background-color--dark .jcc-switchboard__footer .jcc-feedback .jcc-feedback__dialog-body .webform-submission-form fieldset .jcc-feedback__action-button--webform:focus,
 .jcc-feedback .jcc-feedback__dialog-body .webform-submission-form fieldset .jcc-switchboard--has-background-color--dark .jcc-switchboard__footer .jcc-feedback__action-button--webform:focus,
@@ -22150,7 +22157,7 @@ html[dir="rtl"] .jcc-steps-section .jcc-locate-section--has-background-color--da
 }
 
 .jcc-modal__trigger:focus {
-  outline: 0.25rem solid #face00;
+  outline: 0.25rem solid #2c608a;
   outline-offset: 0;
 }
 
